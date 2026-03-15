@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>METALAND AI Co-Pilot</title>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles_v3.css">
+</head>
+<body class="popup-body">
+  <div class="popup-container glassmorphic-panel">
+    <div class="header-vibrant">
+      <h2>🤖 METALAND AI</h2>
+    </div>
+    <div class="status-section">
+      <p class="status-row">
+        <span>Status:</span> 
+        <span id="ext-status" class="status-inactive status-badge">
+          <span class="dot"></span> Checking...
+        </span>
+      </p>
+      <p class="status-row">
+        <span>Forms detected:</span> 
+        <span id="forms-detected" class="metric-value">0</span>
+      </p>
+    </div>
+    <div class="actions-section">
+      <button id="toggle-panel-btn" class="btn-metaland-primary">Open Assistant Panel</button>
+      <button id="clear-logs-btn" class="btn-metaland-secondary">Clear Logs</button>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+  <script src="demo_token_ui.js"></script>
+</body>
+</html>
